@@ -4,15 +4,15 @@
 
 ### Practical technology for learning, everyday life, and cross-border opportunity
 
-**A Malaysia-founded collection of focused digital products and initiatives.**
+**A digital product family under [TGPU Legacy](https://tgpu.my), Malaysia.**
 
-[Explore TGPU](https://tgpu.my) · [Learning Hub](https://learning.tgpu.my) · [TGPU Academy](https://academy.tgpu.my) · [GCC Business Connect](https://connect.tgpu.my)
+[Corporate HQ](https://tgpu.my) · [Product directory](https://tgpu.tech) · [Engineering organisation](https://github.com/tgpu-innovation-labs) · [Learning Hub](https://learning.tgpu.my) · [TGPU Academy](https://academy.tgpu.my) · [GCC Business Connect](https://connect.tgpu.my)
 
 </div>
 
 ---
 
-## About TGPU
+## About TGPU Digital Ecosystem
 
 **TGPU Digital Ecosystem** brings together practical digital solutions across **education, language learning, community support, micro-business productivity, and cross-border business connectivity**.
 
@@ -74,7 +74,9 @@ This GitHub organisation is the emerging official source-control home for the **
 
 **Founder:** [Muhammad Mamduh Saffin](https://github.com/MamduhSaffin)  
 **Location:** Kuala Lumpur, Malaysia  
-**Ecosystem website:** [tgpu.my](https://tgpu.my)  
+**Corporate HQ:** [tgpu.my](https://tgpu.my)  
+**Public product directory:** [tgpu.tech](https://tgpu.tech)  
+**Engineering collaboration:** [TGPU Innovator Labs](https://github.com/tgpu-innovation-labs)  
 **Business enquiries:** [mamduh@tgpugulf.com](mailto:mamduh@tgpugulf.com)
 
 ---
